@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+.DS_Store
+.vscode/
+.idea/
+# generated artifacts (rebuild with: python run_pipeline.py)
+data/processed/
+models/
+reports/
+data/raw/*.csv
