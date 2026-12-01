@@ -1,0 +1,25 @@
+{
+  "matches": 4907,
+  "model_accuracy": 0.6462,
+  "model_roc_auc": 0.7032,
+  "rank_baseline_accuracy": 0.6456,
+  "bookmaker_favourite_accuracy": 0.6828,
+  "accuracy_by_confidence": {
+    "(0.499, 0.6]": {
+      "matches": 1869,
+      "accuracy": 0.5431
+    },
+    "(0.6, 0.7]": {
+      "matches": 1287,
+      "accuracy": 0.6309
+    },
+    "(0.7, 0.8]": {
+      "matches": 996,
+      "accuracy": 0.7269
+    },
+    "(0.8, 1.0]": {
+      "matches": 755,
+      "accuracy": 0.8212
+    }
+  }
+}

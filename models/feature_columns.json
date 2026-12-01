@@ -1,0 +1,19 @@
+[
+  "rank_1_log",
+  "rank_2_log",
+  "rank_diff",
+  "log_rank_ratio",
+  "pts_1_log",
+  "pts_2_log",
+  "pts_diff",
+  "log_pts_ratio",
+  "pts_missing",
+  "best_of",
+  "round_num",
+  "series_level",
+  "indoor",
+  "surface_hard",
+  "surface_clay",
+  "surface_grass",
+  "surface_carpet"
+]

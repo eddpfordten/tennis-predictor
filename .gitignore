@@ -1,4 +1,4 @@
-__pycache__/
+﻿__pycache__/
 *.pyc
 .pytest_cache/
 .venv/
@@ -8,7 +8,16 @@ venv/
 .vscode/
 .idea/
 # generated artifacts (rebuild with: python run_pipeline.py)
-data/processed/
-models/
-reports/
+# Large training/test splits and raw data are excluded.
+data/processed/train.csv
+data/processed/train_features.csv
+data/processed/test.csv
+data/processed/test_features.csv
+data/processed/holdout.csv
+data/processed/holdout_features.csv
 data/raw/*.csv
+
+# Keep the files the app needs at runtime:
+# models/random_forest.joblib, models/feature_columns.json, models/metrics.json
+# data/processed/players_latest.csv
+# reports/feature_importance.*, reports/holdout_predictions.csv, reports/holdout_summary.json
